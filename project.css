@@ -1,0 +1,368 @@
+:root {
+--font-color: #2e2e2e;
+--primary-color: hsl(249, 79%, 71%);
+--secondary-color: #5e2f8d;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Poppins', sans-serif;
+line-height: 1.6;
+color: #333;
+overflow-x: hidden;
+}
+
+.nav-bar {
+position: fixed;
+top: 0;
+background-color: white;
+backdrop-filter: blur(10px);
+z-index: 1000;
+width: 100%;
+padding: 1rem 0;
+}
+
+.nav-container {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 2rem;
+}
+.logo {
+    color: var(--secondary-color);
+    font-size: 1.8rem;
+    font-weight: 700;
+
+}
+.logo:hover {
+    color: var(--primary-color);
+}
+
+.lists {
+display: flex;
+list-style: none;
+gap: 2rem;
+font-weight: bolder;
+        }
+
+
+.lists a {
+            text-decoration: none;
+            color: var(--font-color);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+.lists a:hover {
+            color: var(--primary-color);
+}
+
+/* hero sytle section */
+
+    /* position: relative; */
+.hero {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: white;
+    background: #667EEA;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 1) 0%, rgba(118, 75, 162, 1) 100%);
+}
+
+.hero-content {
+    max-width: 600px;
+
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+
+
+}
+
+.hero-content p {
+    font-weight: 400;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    
+}
+
+
+.hero-content a {
+    background-color:rgba(255, 255, 255, 0.2);;
+    color: white;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    border: 2px solid white;
+    transition: all 1s;
+}
+
+.hero-content a:hover {
+    color: var(--secondary-color);
+    background-color: white;
+}
+
+
+
+/* second section style */
+
+
+.destinations {
+padding: 5rem 0;
+background: #f8f9fa;
+}
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 2rem;
+}
+
+.section-title {
+text-align: center;
+font-size: 2.5rem;
+font-weight: 700;
+margin-bottom: 3rem;
+color: var(--secondary-color) ;
+}
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+
+.card{
+border-radius: 15px;
+overflow: hidden;
+}
+
+.card:hover {
+transform: translatey(-10px);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-img {
+height: 200px;
+background:linear-gradient(135deg, rgba(102, 126, 234, 1) 0%, rgba(118, 75, 162, 1) 100%);
+position: relative;
+overflow: hidden;
+}
+.card-img::before {
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(135deg, rgba(102, 126, 234, 1) 0%, rgba(118, 75, 162, 1) 100%);
+}
+.card-content {
+padding: 1.5rem;
+}
+
+.card-title {
+font-size: 1.3rem;
+font-weight: 600;
+margin-bottom: 0.5rem;
+color: var(--font-color);
+}
+
+.card-description {
+color: var(--font-color);
+margin-bottom: 1rem;
+}
+
+.a{
+text-decoration: none;
+color: var(--secondary-color);
+}
+
+.a:hover{
+    color:var(--primary-color);
+
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    justify-items: center; 
+}
+
+.card {
+    width: 100%;
+    max-width: 350px;
+background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+.features {
+padding: 5rem 0;
+background: white;
+}
+
+.features-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 2rem;
+}
+
+.feature-card {
+text-align: center;
+padding: 2rem;
+border-radius: 15px;
+transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+transform: translateY(-5px);
+}
+
+.feature-icon {
+font-size: 3rem;
+color: var(--primary-color);
+margin-bottom: 1rem;
+}
+
+.feature-title {
+font-size: 1.2rem;
+font-weight: 600;
+margin-bottom: 1rem;
+color: var(--font-color);
+}
+
+.feature-description {
+color: var(--font-color);
+}
+
+.testimonials {
+padding: 5rem 0;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+
+}
+
+.testimonials .section-title {
+color: white;
+-webkit-text-fill-color: white;
+}
+
+.testimonials-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+
+.testimonial-card {
+background: var(--font-color);
+padding: 2rem;
+border-radius: 15px;
+backdrop-filter: blur(10px);
+border: 1px solid var(--font-color);
+}
+
+.testimonial-text {
+font-style: italic;
+margin-bottom: 1rem;
+font-size: 1.1rem;
+}
+
+.testimonial-author {
+font-weight: 600;
+}
+.contact {
+padding: 5rem 0;
+background: #f8f9fa;
+}
+
+.contact-content {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 3rem;
+align-items: center;
+}
+
+.contact-info h3 {
+font-size: 2rem;
+margin-bottom: 1rem;
+color: var(--font-color);
+}
+
+.contact-info p {
+color: var(--font-color);
+margin-bottom: 2rem;
+}
+
+.contact-form {
+background: white;
+padding: 2rem;
+border-radius: 15px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+margin-bottom: 1rem;
+}
+
+.form-group label {
+display: block;
+margin-bottom: 0.5rem;
+font-weight: 500;
+color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+width: 100%;
+padding: 0.8rem;
+border: 2px solid #e9ecef;
+border-radius: 8px;
+font-family: inherit;
+transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+outline: none;
+border-color:var(--secondary-color);
+}
+
+.submit-btn {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+border: none;
+padding: 1rem 2rem;
+border-radius: 8px;
+font-weight: 600;
+cursor: pointer;
+transition: transform 0.3s ease;
+}
+
+.submit-btn:hover {
+transform: translateY(-2px);
+}
+
+        /* Footer */
+.footer {
+background: #414141;
+color: white;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 2rem 7rem;
+margin: auto;
+
+}
